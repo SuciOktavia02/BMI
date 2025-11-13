@@ -1,0 +1,186 @@
+body {
+    background-color: white;
+    font-family: "Poppins", serif;
+    margin: 0;
+}
+
+header {
+    background-color: #5ea3a3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo-header {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    margin: 0;
+    object-fit: cover;
+    margin-left: 10px;
+}
+
+h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    height: 500px;
+    margin-left: 40px;
+}
+
+.judul {
+    width: 380px;
+    color: #217c77;
+    display: inline-block;
+    padding: 15px;
+}
+
+.deskripsi {
+    text-align: justify;
+    margin: 0;
+}
+
+h1 {
+    margin: 0;
+}
+
+.hero-image {
+    height: 750px;
+    width: 750px;
+    clip-path: inset(15% 0 20% 0);
+}
+
+.hero {
+    display: inline-block;
+}
+
+input,
+select {
+    background-color: #217c77;
+    border-style: none;
+    height: 45px;
+    width: 185px;
+    border-radius: 23px;
+    margin-left: 60px;
+    color: white;
+    text-align: center;
+}
+
+#input:focus {
+    border-color: white;
+}
+
+button {
+    background-color: #217c77;
+    border-style: none;
+    height: 40px;
+    width: 130px;
+    border-radius: 23px;
+    color: white;
+    margin-left: 210px;
+    font-weight: 750;
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+
+button:hover {
+    height: 42px;
+    width: 132px;
+    background-color: #5ea3a3;
+    color: gray;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:active {
+    background-color: #217c77;
+    color: white;
+}
+
+.input1,
+.input2 {
+    margin-bottom: 50px;
+    display: inline-block;
+}
+
+input::placeholder {
+    color: white;
+    text-align: center;
+    font-weight: 500;
+}
+
+.input-form {
+    margin-top: 30px;
+    display: inline-block;
+    border-right: 3px solid #217c77;
+    padding-right: 130px;
+    padding-top: 30px;
+    margin-bottom: 15px;
+}
+
+.output {
+    color: #217c77;
+    display: inline-block;
+    margin-left: 80px;
+    padding-left: 30px;
+    padding-top: 30px;
+    margin-bottom: 50px;
+}
+
+p {
+    margin: 0;
+}
+
+.nilai-bmi,
+.nilai-bfp {
+    font-size: 70px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.kategori {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+.bmi-p {
+    font-size: 33px;
+}
+
+.kategori-bmi {
+    font-size: 13.5px;
+    margin-left: 4px;
+}
+
+.output-bmi {
+    padding-bottom: 85px;
+}
+
+.output-bfp {
+    padding-bottom: 30px;
+}
+
+.error-container {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
